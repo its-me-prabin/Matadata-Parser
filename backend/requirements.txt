@@ -1,0 +1,39 @@
+# ── Django core ───────────────────────────────────────────────
+Django==4.2.9
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+django-filter==23.5
+dj-database-url==2.1.0
+django-storages==1.14.2
+whitenoise==6.6.0
+
+# ── Database ──────────────────────────────────────────────────
+psycopg2-binary==2.9.9
+
+# ── Celery / Redis ────────────────────────────────────────────
+celery==5.3.6
+redis==5.0.1
+django-celery-results==2.5.1
+kombu==5.3.3
+flower==2.0.1
+
+# ── PDF & Image processing ───────────────────────────────────
+pdf2image==1.17.0
+Pillow==10.2.0
+opencv-python-headless==4.9.0.80
+pytesseract==0.3.10
+numpy==1.26.3
+
+# ── Language detection ────────────────────────────────────────
+langdetect==1.0.9
+
+# ── Export ───────────────────────────────────────────────────
+openpyxl==3.1.2
+
+# ── Server ───────────────────────────────────────────────────
+gunicorn==21.2.0
+
+# ── Utils ────────────────────────────────────────────────────
+python-dotenv==1.0.0
+boto3==1.34.14
